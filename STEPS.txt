@@ -1,0 +1,31 @@
+JUGNU GHERA - PLAY STORE TAK KE STEPS
+(Chrome mein "Desktop site" on rakhein)
+
+A. APP FILE (.aab) BANANA
+1. github.com par free account banayein, phir ek nayi PRIVATE repository banayein.
+2. "uploading an existing file" se jugnu-android.zip upload karein (unzip mat karein). Commit karein.
+3. Settings > Secrets and variables > Actions > New repository secret.
+   private.zip ke andar github-secrets.txt se do secret banayein, naam bilkul yahi:
+   KEY_PASSWORD  aur  KEYSTORE_BASE64
+4. Add file > Create new file. Naam likhein: .github/workflows/build.yml
+   build.yml ka poora text paste karke commit karein.
+5. Actions tab > Build AAB > Run workflow.
+6. Hara nishaan aane par us run ko kholein, neeche se jugnu-ghera-aab download karke unzip karein.
+   Andar app-release.aab hai.
+   Laal nishaan aaye to error ka screenshot Claude ko bhejein.
+
+B. PLAY CONSOLE
+1. play.google.com/console par account banayein ($25, ID verification).
+2. Create app > Game > Free.
+3. store.zip se icon, banner, screenshots aur listing.txt ka text daalein.
+4. privacy-policy.txt mein apna email likhkar Google Sites par public page banayein, uska link dein.
+5. Content rating, target audience, data safety, ads form bharein.
+6. Testing > Closed testing > release banayein, app-release.aab upload karein,
+   12 testers jodein. Unhe lagatar 14 din opted-in rehna hai.
+7. Dashboard > Apply for production.
+
+ZAROORI
+- private.zip kisi ko mat bhejein aur GitHub par upload mat karein. Do jagah backup rakhein.
+- Package name com.jugnughera.game pehli upload ke baad badal nahi sakta.
+  Agar Play Console kahe ki ye pehle se use mein hai, to Claude ko batayein.
+- Har naye update mein app/build.gradle ka versionCode 1 badhana hoga.
